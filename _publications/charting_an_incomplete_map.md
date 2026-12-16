@@ -1,6 +1,6 @@
 ---
 title: >
-"Charting an Incomplete Map: Bias, Missingness, and the Measurement of International NGOs"
+Charting an Incomplete Map: Bias, Missingness, and the Measurement of International NGOs
 layout: publication
 collection: publications
 permalink: /charting_an_incomplete_map
