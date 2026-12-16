@@ -3,9 +3,9 @@ title: >
   Words of Warcraft: Experimental Evidence on Norm Subversion Following Russia's Invasion of Ukraine
 collection: publications
 layout: publication
-permalink: /2026_words-of-warcraft
-date: 2026-05-01
-venue: 'Working Paper'
+permalink: /pavlik_pike_words_of_warcraft.md
+date: 2026-12-16
+venue: 'Submitted'
 citation: >
   Pavlik, Melissa and Ryan Pike. 2026. "Words of Warcraft: Experimental Evidence on Norm Subversion Following Russia's Invasion of Ukraine." <i>Working Paper</i>.
 notes: >
