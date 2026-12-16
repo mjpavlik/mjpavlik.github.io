@@ -3,7 +3,7 @@ title: >
   Words of Warcraft: Experimental Evidence on Norm Subversion Following Russia's Invasion of Ukraine
 collection: publications
 layout: publication
-permalink: /pavlik_pike_words_of_warcraft.md
+permalink: /pavlik_pike_words_of_warcraft
 date: 2026-12-16
 venue: 'Working Paper'
 citation: >
