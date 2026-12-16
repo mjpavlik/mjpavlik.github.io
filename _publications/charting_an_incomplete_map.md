@@ -6,8 +6,7 @@ collection: publications
 permalink: /charting_an_incomplete_map
 venue: 'Revise and Resubmit at the <i>Journal of Politics (JOP)</i>'
 citation: >
-  Bush, Sarah Sunn, Jennifer Hadden, and Melissa Pavlik. 2026. "Charting an Incomplete Map: Bias, Missingness, and
-the Measurement of International NGOs." <i>Working Paper.</i>
+  Bush, Sarah Sunn, Jennifer Hadden, and Melissa Pavlik. 2026. "Charting an Incomplete Map: Bias, Missingness, and the Measurement of International NGOs." <i>Working Paper.</i>
 notes: >
   Presented at <i>Political Economy of International Organizations (PEIO)</i>, 2024; <i>Virtual International Political Economy Seminar (VIPES)</i>, 2024; and <i>American Political Science Association (APSA)</i>, 2024. This work was supported by the National Science Foundation.
 abstract: >
