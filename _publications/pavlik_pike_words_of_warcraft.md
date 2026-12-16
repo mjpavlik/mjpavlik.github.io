@@ -5,7 +5,7 @@ collection: publications
 layout: publication
 permalink: /pavlik_pike_words_of_warcraft.md
 date: 2026-12-16
-venue: 'Submitted'
+venue: 'Working Paper'
 citation: >
   Pavlik, Melissa and Ryan Pike. 2026. "Words of Warcraft: Experimental Evidence on Norm Subversion Following Russia's Invasion of Ukraine." <i>Working Paper</i>.
 notes: >
