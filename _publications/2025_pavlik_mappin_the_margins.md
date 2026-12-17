@@ -8,7 +8,7 @@ date: 2026-06-01
 venue: Working Paper
 citation:  > 
   Pavlik, Melissa. 2026. "Mapping the Margins: Geospatial Tools for the Measurement of informal Economies." <i>Working Paper</i>.
-# pdf: files/2025_mapping-the-margins_SLIDES.pdf
+# pdf: files/2025_pavlik_mappin_the_margins.pdf
 notes: >
   Presented at <i>European Political Science Association (EPSA)</i>, 2025; American Political Science Asssociation (APSA), 2025.
 ---
